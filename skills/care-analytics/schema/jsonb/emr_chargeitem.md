@@ -26,6 +26,10 @@ Distilled from Pydantic API specs — strong hints, not guarantees; custom seria
 
 - ChargeItemOverrideReason?, optional — ChargeItemReadSpec, ChargeItemSpec, ChargeItemUpdateSpec, ChargeItemWriteSpec
 
+## tags_data
+
+- shape unknown — no spec declares this field (check serializers; default is dict)
+
 ## discount_configuration
 
 - dict?, optional — ChargeItemReadSpec

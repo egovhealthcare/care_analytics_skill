@@ -22,6 +22,10 @@ Distilled from Pydantic API specs — strong hints, not guarantees; custom seria
 
 - dict, required — AccountRetrieveSpec
 
+## tags_data
+
+- shape unknown — no spec declares this field (check serializers; default is dict)
+
 ## extensions
 
 - dict, required — AccountRetrieveSpec

@@ -18,6 +18,8 @@ bases: EMRBaseModel (inherited columns: `_base_models.md`)
 - `facility` foreign_key -> facility_facility [col: facility_id]
 - `parent` foreign_key -> emr_facilitylocation [col: parent_id] NULL
 - `has_children` boolean default=False
+- `has_sub_locations` boolean default=False
+- `has_beds` boolean default=False
 - `level_cache` integer default=0
 - `parent_cache` array<integer> default=list
 - `metadata` jsonb default=dict
@@ -26,5 +28,6 @@ bases: EMRBaseModel (inherited columns: `_base_models.md`)
 - `current_encounter` foreign_key -> emr_encounter [col: current_encounter_id] NULL
 - `sort_index` integer default=0
 - `tags` array<integer> default=list
+- `tags_data` jsonb default=dict
 
-JSONB shapes (`history`, `meta`, `location_type`, `metadata`, `cached_parent_json`): `jsonb/emr_facilitylocation.md`
+JSONB shapes (`history`, `meta`, `location_type`, `metadata`, `cached_parent_json`, `tags_data`): `jsonb/emr_facilitylocation.md`

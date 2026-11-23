@@ -19,7 +19,8 @@ bases: EMRBaseModel (inherited columns: `_base_models.md`)
 - `parent` foreign_key -> emr_tagconfig [col: parent_id] NULL
 - `has_children` boolean default=False
 - `root_tag_config` foreign_key -> emr_tagconfig [col: root_tag_config_id] NULL
+- `expiry_metadata` jsonb default=dict
 - `resource` string(255)
 - `metadata` jsonb NULL
 
-JSONB shapes (`history`, `meta`, `cached_parent_json`, `metadata`): `jsonb/emr_tagconfig.md`
+JSONB shapes (`history`, `meta`, `cached_parent_json`, `expiry_metadata`, `metadata`): `jsonb/emr_tagconfig.md`

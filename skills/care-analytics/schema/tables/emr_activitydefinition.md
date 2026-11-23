@@ -25,6 +25,7 @@ bases: SlugBaseModel (inherited columns: `_base_models.md`)
 - `diagnostic_report_codes` jsonb NULL
 - `healthcare_service` foreign_key -> emr_healthcareservice [col: healthcare_service_id] NULL
 - `tags` array<integer> default=list
+- `tags_data` jsonb default=dict
 - `category` foreign_key -> emr_resourcecategory [col: category_id] NULL
 
-JSONB shapes (`history`, `meta`, `code`, `body_site`, `diagnostic_report_codes`): `jsonb/emr_activitydefinition.md`
+JSONB shapes (`history`, `meta`, `code`, `body_site`, `diagnostic_report_codes`, `tags_data`): `jsonb/emr_activitydefinition.md`

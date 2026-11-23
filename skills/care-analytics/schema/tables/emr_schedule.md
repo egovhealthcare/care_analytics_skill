@@ -13,5 +13,8 @@ bases: EMRBaseModel (inherited columns: `_base_models.md`)
 - `revisit_allowed_days` integer NULL
 - `revisit_charge_item_definition` foreign_key -> emr_chargeitemdefinition [col: revisit_charge_item_definition_id] NULL
 - `is_public` boolean default=False
+- `organizations` array<integer> default=list
+- `care_team` jsonb default=list
+- `encounter_type` string(100) NULL
 
-JSONB shapes (`history`, `meta`): `jsonb/emr_schedule.md`
+JSONB shapes (`history`, `meta`, `care_team`): `jsonb/emr_schedule.md`

@@ -29,7 +29,7 @@ Distilled from Pydantic API specs — strong hints, not guarantees; custom seria
 
 ## definitions
 
-- `CollectionSpec`: {collector: uuid?, collected_date_time: datetime?, quantity: QuantitySpec?, method: Coding?, procedure: uuid?, body_site: Coding?, fasting_status_codeable_concept: Coding?, fasting_status_duration: DurationSpec?}
+- `CollectionSpec`: {collector: uuid?, collected_date_time: datetime?, quantity: QuantitySpec?, method: Coding?, body_site: Coding?, fasting_status_codeable_concept: Coding?, fasting_status_duration: DurationSpec?}
 - `DurationSpec`: {value: int, unit: Coding}
 - `ProcessingSpec`: {description: str, method: Coding?, performer: uuid?, time_date_time: str}
 - `QuantitySpec`: {value: decimal, unit: Coding}

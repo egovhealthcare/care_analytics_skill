@@ -8,11 +8,11 @@ Distilled from Pydantic API specs — strong hints, not guarantees; custom seria
 
 ## meta
 
-- dict, optional — ValueSetBaseSpec, ValueSetReadSpec, ValueSetSpec
+- dict, optional — ValueSetBaseSpec, ValueSetCreateSpec, ValueSetMinimalReadSpec, ValueSetReadSpec +2
 
 ## compose
 
-- ValueSetCompose, required — ValueSetBaseSpec, ValueSetReadSpec, ValueSetSpec
+- ValueSetCompose, required — ValueSetBaseSpec, ValueSetCreateSpec, ValueSetMinimalReadSpec, ValueSetReadSpec +2
 
 ## definitions
 

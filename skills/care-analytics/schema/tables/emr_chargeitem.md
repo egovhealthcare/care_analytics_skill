@@ -25,7 +25,8 @@ bases: EMRBaseModel (inherited columns: `_base_models.md`)
 - `paid_invoice` foreign_key -> emr_invoice [col: paid_invoice_id] NULL
 - `paid_on` datetime NULL
 - `tags` array<integer> default=list
+- `tags_data` jsonb default=dict
 - `performer_actor` foreign_key -> users_user [col: performer_actor_id] NULL
 - `discount_configuration` jsonb NULL
 
-JSONB shapes (`history`, `meta`, `code`, `unit_price_components`, `total_price_components`, `override_reason`, `discount_configuration`): `jsonb/emr_chargeitem.md`
+JSONB shapes (`history`, `meta`, `code`, `unit_price_components`, `total_price_components`, `override_reason`, `tags_data`, `discount_configuration`): `jsonb/emr_chargeitem.md`

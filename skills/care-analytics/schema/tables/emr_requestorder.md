@@ -9,6 +9,7 @@ bases: EMRBaseModel (inherited columns: `_base_models.md`)
 - `status` string(255)
 - `note` string NULL
 - `tags` array<integer> default=list
+- `tags_data` jsonb default=dict
 - `supplier` foreign_key -> emr_organization [col: supplier_id] NULL
 - `priority` string(255)
 - `intent` string(255)
@@ -17,4 +18,4 @@ bases: EMRBaseModel (inherited columns: `_base_models.md`)
 - `origin` foreign_key -> emr_facilitylocation [col: origin_id] NULL
 - `destination` foreign_key -> emr_facilitylocation [col: destination_id]
 
-JSONB shapes (`history`, `meta`): `jsonb/emr_requestorder.md`
+JSONB shapes (`history`, `meta`, `tags_data`): `jsonb/emr_requestorder.md`

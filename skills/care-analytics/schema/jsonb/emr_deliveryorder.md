@@ -10,6 +10,10 @@ Distilled from Pydantic API specs — strong hints, not guarantees; custom seria
 
 - dict, optional — BaseSupplyDeliveryOrderSpec, SupplyDeliveryOrderReadSpec, SupplyDeliveryOrderRetrieveSpec, SupplyDeliveryOrderWriteSpec
 
+## tags_data
+
+- shape unknown — no spec declares this field (check serializers; default is dict)
+
 ## extensions
 
 - shape unknown — no spec declares this field (check serializers; default is dict)

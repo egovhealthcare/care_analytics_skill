@@ -14,8 +14,9 @@ bases: EMRBaseModel (inherited columns: `_base_models.md`)
 - `approval_status` string(100) NULL
 - `alternate_identifier` string(100) NULL
 - `tags` array<integer> default=list
+- `tags_data` jsonb default=dict
 
-JSONB shapes (`history`, `meta`): `jsonb/emr_medicationrequestprescription.md`
+JSONB shapes (`history`, `meta`, `tags_data`): `jsonb/emr_medicationrequestprescription.md`
 
 ## Model meta
 

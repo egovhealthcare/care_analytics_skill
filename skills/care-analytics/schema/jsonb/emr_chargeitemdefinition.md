@@ -14,6 +14,10 @@ Distilled from Pydantic API specs — strong hints, not guarantees; custom seria
 
 - list[MonetaryComponent], required — ChargeItemDefinitionReadSpec, ChargeItemDefinitionSpec, ChargeItemDefinitionWriteSpec
 
+## tags_data
+
+- shape unknown — no spec declares this field (check serializers; default is dict)
+
 ## discount_configuration
 
 - DiscountConfiguration?, required — ChargeItemDefinitionReadSpec, ChargeItemDefinitionSpec, ChargeItemDefinitionWriteSpec

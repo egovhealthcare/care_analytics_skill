@@ -8,4 +8,14 @@ Distilled from Pydantic API specs — strong hints, not guarantees; custom seria
 
 ## meta
 
-- dict, optional — ScheduleBaseSpec, ScheduleCreateSpec, ScheduleReadSpec, ScheduleUpdateSpec
+- dict, optional — ScheduleBaseSpec, ScheduleCreateSpec, ScheduleReadSpec, ScheduleRetrieveSpec +2
+
+## care_team
+
+- list[EncounterCareTeamMemberSpec], optional — ScheduleCreateSpec, ScheduleUpdateSpec, ScheduleWriteSpec
+- list[dict], optional — ScheduleRetrieveSpec
+
+## definitions
+
+- `Coding`: {system: str?, version: str?, code: str, display: str?}
+- `EncounterCareTeamMemberSpec`: {user_id: uuid, role: Coding}

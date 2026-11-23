@@ -21,6 +21,7 @@ bases: EMRBaseModel (inherited columns: `_base_models.md`)
 - `current_location` foreign_key -> emr_facilitylocation [col: current_location_id] NULL
 - `discharge_summary_advice` string NULL
 - `tags` array<integer> default=list
+- `tags_data` jsonb default=dict
 - `extensions` jsonb default=dict
 
-JSONB shapes (`history`, `meta`, `status_history`, `period`, `hospitalization`, `care_team`, `extensions`): `jsonb/emr_encounter.md`
+JSONB shapes (`history`, `meta`, `status_history`, `period`, `hospitalization`, `care_team`, `tags_data`, `extensions`): `jsonb/emr_encounter.md`

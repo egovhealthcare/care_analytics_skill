@@ -8,11 +8,11 @@ Distilled from Pydantic API specs — strong hints, not guarantees; custom seria
 
 ## meta
 
-- dict, optional — BaseConditionSpec, ChronicConditionUpdateSpec, ConditionReadSpec, ConditionSpec +1
+- dict, optional — BaseConditionSpec, ChronicConditionUpdateSpec, ConditionReadSpec, ConditionSpec +3
 
 ## code
 
-- Coding (valueset-bound), required — ChronicConditionUpdateSpec, ConditionSpec, ConditionUpdateSpec
+- Coding (valueset-bound), required — ChronicConditionUpdateSpec, ConditionSpec, ConditionUpdateSpec, SymptomSpec +1
 - Coding, required — ConditionReadSpec
 
 ## body_site
@@ -21,11 +21,11 @@ Distilled from Pydantic API specs — strong hints, not guarantees; custom seria
 
 ## onset
 
-- ConditionOnSetSpec, optional — ChronicConditionUpdateSpec, ConditionReadSpec, ConditionSpec, ConditionUpdateSpec
+- ConditionOnSetSpec, optional — ChronicConditionUpdateSpec, ConditionReadSpec, ConditionSpec, ConditionUpdateSpec +2
 
 ## abatement
 
-- ConditionAbatementSpec, optional — ChronicConditionUpdateSpec, ConditionReadSpec, ConditionSpec, ConditionUpdateSpec
+- ConditionAbatementSpec, optional — ChronicConditionUpdateSpec, ConditionReadSpec, ConditionSpec, ConditionUpdateSpec +2
 
 ## definitions
 

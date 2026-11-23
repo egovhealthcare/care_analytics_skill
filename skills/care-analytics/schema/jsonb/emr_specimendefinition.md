@@ -20,7 +20,7 @@ Distilled from Pydantic API specs — strong hints, not guarantees; custom seria
 
 ## collection
 
-- Coding? (valueset-bound), optional — BaseSpecimenDefinitionSpec, SpecimenDefinitionReadSpec, SpecimenDefinitionWriteSpec
+- CollectionTemplateSpec?, optional — BaseSpecimenDefinitionSpec, SpecimenDefinitionReadSpec, SpecimenDefinitionWriteSpec
 
 ## type_tested
 
@@ -28,6 +28,7 @@ Distilled from Pydantic API specs — strong hints, not guarantees; custom seria
 
 ## definitions
 
+- `CollectionTemplateSpec`: {code: Coding?, quantity: QuantitySpec?, method: Coding?, body_site: Coding?}
 - `ContainerSpec`: {description: str?, capacity: QuantitySpec?, minimum_volume: MinimumVolumeSpec?, cap: Coding?, preparation: str?}
 - `DurationSpec`: {value: decimal, unit: Coding}
 - `HandlingSpec`: {temperature_qualifier: HandlingConditionOptions?, temperature_range: RangeSpec?, max_duration: DurationSpec?, instruction: str?}

@@ -24,5 +24,6 @@ bases: EMRBaseModel (inherited columns: `_base_models.md`)
 - `activity_definition` foreign_key -> emr_activitydefinition [col: activity_definition_id] NULL
 - `requester` foreign_key -> users_user [col: requester_id] NULL
 - `tags` array<integer> default=list
+- `tags_data` jsonb default=dict
 
-JSONB shapes (`history`, `meta`, `code`, `body_site`): `jsonb/emr_servicerequest.md`
+JSONB shapes (`history`, `meta`, `code`, `body_site`, `tags_data`): `jsonb/emr_servicerequest.md`

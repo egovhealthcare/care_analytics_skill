@@ -23,6 +23,7 @@ bases: EMRBaseModel (inherited columns: `_base_models.md`)
 - `facility_identifiers` jsonb NULL default=dict
 - `instance_tags` array<integer> default=list
 - `facility_tags` jsonb NULL default=dict
+- `tags_data` jsonb default=dict
 - `extensions` jsonb default=dict
 
-JSONB shapes (`history`, `meta`, `instance_identifiers`, `facility_identifiers`, `facility_tags`, `extensions`): `jsonb/emr_patient.md`
+JSONB shapes (`history`, `meta`, `instance_identifiers`, `facility_identifiers`, `facility_tags`, `tags_data`, `extensions`): `jsonb/emr_patient.md`

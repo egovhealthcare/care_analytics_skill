@@ -12,8 +12,9 @@ bases: EMRBaseModel (inherited columns: `_base_models.md`)
 - `status` string
 - `note` string NULL
 - `tags` array<integer> default=list
+- `tags_data` jsonb default=dict
 - `associated_encounter` foreign_key -> emr_encounter [col: associated_encounter_id] NULL
 - `token` foreign_key -> emr_token [col: token_id] NULL
 - `charge_item` foreign_key -> emr_chargeitem [col: charge_item_id] NULL
 
-JSONB shapes (`history`, `meta`): `jsonb/emr_tokenbooking.md`
+JSONB shapes (`history`, `meta`, `tags_data`): `jsonb/emr_tokenbooking.md`

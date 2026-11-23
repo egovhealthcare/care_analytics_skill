@@ -19,6 +19,10 @@ Distilled from Pydantic API specs — strong hints, not guarantees; custom seria
 
 - Coding? (valueset-bound), optional — BaseServiceRequestSpec, ServiceRequestCreateSpec, ServiceRequestReadSpec, ServiceRequestRetrieveSpec +2
 
+## tags_data
+
+- shape unknown — no spec declares this field (check serializers; default is dict)
+
 ## definitions
 
 - `Coding`: {system: str?, version: str?, code: str, display: str?}

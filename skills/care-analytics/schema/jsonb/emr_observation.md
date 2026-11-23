@@ -9,35 +9,37 @@ Distilled from Pydantic API specs — strong hints, not guarantees; custom seria
 ## meta
 
 - dict, optional — BaseObservationSpec, ObservationReadSpec, ObservationRetrieveSpec, ObservationSpec +1
+- ClassVar, optional — ObservationCreateSpec
 
 ## category
 
-- Coding?, optional — BaseObservationSpec, ObservationReadSpec, ObservationRetrieveSpec, ObservationSpec +1
+- Coding?, optional — BaseObservationSpec, ObservationCreateSpec, ObservationReadSpec, ObservationRetrieveSpec +2
 
 ## main_code
 
 - Coding?, optional — BaseObservationSpec, ObservationReadSpec, ObservationRetrieveSpec, ObservationSpec +1
+- Coding, required — ObservationCreateSpec
 
 ## alternate_coding
 
-- CodeableConcept?, optional — BaseObservationSpec, ObservationReadSpec, ObservationRetrieveSpec, ObservationSpec +1
+- CodeableConcept?, optional — BaseObservationSpec, ObservationCreateSpec, ObservationReadSpec, ObservationRetrieveSpec +2
 
 ## performer
 
-- Performer?, optional — BaseObservationSpec, ObservationReadSpec, ObservationRetrieveSpec, ObservationSpec +1
+- Performer?, optional — BaseObservationSpec, ObservationCreateSpec, ObservationReadSpec, ObservationRetrieveSpec +2
 
 ## value
 
-- QuestionnaireSubmitResultValue, required — BaseObservationSpec, ObservationReadSpec, ObservationRetrieveSpec, ObservationSpec
+- QuestionnaireSubmitResultValue, required — BaseObservationSpec, ObservationCreateSpec, ObservationReadSpec, ObservationRetrieveSpec +1
 - QuestionnaireSubmitResultValue?, optional — ObservationUpdateSpec
 
 ## body_site
 
-- Coding? (valueset-bound), optional — BaseObservationSpec, ObservationReadSpec, ObservationRetrieveSpec, ObservationSpec +1
+- Coding? (valueset-bound), optional — BaseObservationSpec, ObservationCreateSpec, ObservationReadSpec, ObservationRetrieveSpec +2
 
 ## method
 
-- Coding? (valueset-bound), optional — BaseObservationSpec, ObservationReadSpec, ObservationRetrieveSpec, ObservationSpec +1
+- Coding? (valueset-bound), optional — BaseObservationSpec, ObservationCreateSpec, ObservationReadSpec, ObservationRetrieveSpec +2
 
 ## reference_range
 
@@ -49,7 +51,7 @@ Distilled from Pydantic API specs — strong hints, not guarantees; custom seria
 
 ## component
 
-- list[Component], optional — BaseObservationSpec, ObservationReadSpec, ObservationRetrieveSpec, ObservationSpec +1
+- list[Component], optional — BaseObservationSpec, ObservationCreateSpec, ObservationReadSpec, ObservationRetrieveSpec +2
 
 ## definitions
 
@@ -59,4 +61,4 @@ Distilled from Pydantic API specs — strong hints, not guarantees; custom seria
 - `QuestionnaireSubmitResultValue`: {value: str?, unit: Coding?, coding: Coding?}
 - `ReferenceRange`: {min: float?, max: float?, unit: str?, interpretation: str, value: str?}
 - `PerformerType`: 'related_person' | 'user'
-- unresolved refs: Coding
+- unresolved refs: ClassVar, Coding

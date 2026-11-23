@@ -7,6 +7,10 @@ Every enum-ish class and choices constant found in the scanned source, grouped b
 - `AccountStatusOptions`: active, inactive, entered_in_error, on_hold
 - `AccountBillingStatusOptions`: open, carecomplete_notbilled, billing, closed_baddebt, closed_voided, closed_completed, closed_combined
 
+## care/emr/resources/action/spec.py
+
+- `ActionContextOptions`: APPOINTMENT, PATIENT
+
 ## care/emr/resources/activity_definition/spec.py
 
 - `ActivityDefinitionStatusOptions`: draft, active, retired, unknown
@@ -86,7 +90,7 @@ Every enum-ish class and choices constant found in the scanned source, grouped b
 
 ## care/emr/resources/file_upload/spec.py
 
-- `FileTypeChoices`: patient, encounter, consent, diagnostic_report, service_request
+- `FileTypeChoices`: patient, encounter, consent, diagnostic_report, service_request, referral
 - `FileCategoryChoices`: audio, xray, identity_proof, unspecified, discharge_summary, consent_attachment
 
 ## care/emr/resources/form_submission/spec.py
@@ -96,6 +100,15 @@ Every enum-ish class and choices constant found in the scanned source, grouped b
 ## care/emr/resources/healthcare_service/spec.py
 
 - `HealthcareServiceInternalType`: pharmacy, lab, scheduling, store
+
+## care/emr/resources/immunisation/immunization.py
+
+- `ImmunizationStatus`: draft, completed, entered_in_error, not_done
+- `ImmunizationReason`: IMMUNE, MEDPREC, OSTOCK, PATOBJ, PHILISOP, RELIG, VACEFF, VACSAF
+
+## care/emr/resources/immunisation/recommendation.py
+
+- `ImmunizationRecommendationForecastStatus`: due, immune, contraindicated, complete
 
 ## care/emr/resources/inventory/inventory_item/spec.py
 
@@ -196,6 +209,10 @@ Every enum-ish class and choices constant found in the scanned source, grouped b
 
 - `LoginMethod`: totp, backup
 
+## care/emr/resources/notes/constants.py
+
+- `NoteThreadType`: patient, referral
+
 ## care/emr/resources/observation/spec.py
 
 - `ObservationStatus`: final, amended, entered_in_error
@@ -229,19 +246,38 @@ Every enum-ish class and choices constant found in the scanned source, grouped b
 - `PaymentReconciliationOutcomeOptions`: queued, complete, error, partial
 - `PaymentReconciliationPaymentMethodOptions`: cash, ccca, cchk, cdac, chck, ddpo, debc
 
+## care/emr/resources/procedure/spec.py
+
+- `ProcedureStatus`: completed, not_done, stopped, entered_in_error, unknown
+- `ProcedureOutcome`: successful, unsuccessful, partially_successful
+
 ## care/emr/resources/questionnaire/spec.py
 
+- `QuestionnaireAuthContext`: instance, facility_organization, facility, user
 - `EnableOperator`: exists, equals, not_equals, greater, less, greater_or_equals, less_or_equals
 - `EnableBehavior`: all, any
 - `DisabledDisplay`: hidden, protected
 - `QuestionType`: group, boolean, decimal, integer, string, text, display, date, dateTime, time, choice, url, quantity, structured
 - `AnswerConstraint`: required, optional
 - `QuestionnaireStatus`: active, retired, draft
-- `SubjectType`: patient, encounter
+- `SubjectType`: patient, encounter, referral, location, device, facility
 
 ## care/emr/resources/questionnaire_response/spec.py
 
 - `QuestionnaireResponseStatusChoices`: completed, entered_in_error
+
+## care/emr/resources/referral/common.py
+
+- `ReferralEntityType`: external_organization, internal_organization, facility, external
+- `ReferralAvailabilityStatus`: active, inactive, draft
+- `ReferralType`: consultation, lab
+- `ReferralQuestionnaireType`: request, response
+
+## care/emr/resources/referral/spec.py
+
+- `ReferralStatus`: pending, in_progress, completed, cancelled, rejected
+- `ReferralResourceType`: diagnostic_report, observation, condition, allergy_intolerance, service_request, specimen, questionnaire_response, file_upload, immunization, appointment, referral
+- `ReferralResourceCategory`: source, response, metadata
 
 ## care/emr/resources/report/template/spec.py
 
@@ -296,9 +332,19 @@ Every enum-ish class and choices constant found in the scanned source, grouped b
 - `TagResource`: encounter, activity_definition, service_request, charge_item, charge_item_definition, patient, token_booking, medication_request_prescription, supply_request_order, supply_delivery_order, account, location
 - `TagStatus`: active, archived
 
+## care/emr/resources/user/spec.py
+
+- `CEFRLevel`: A1, A2, B1, B2, C1, C2
+
 ## care/emr/resources/valueset/spec.py
 
+- `ValueSetAuthContext`: instance, facility_organization, facility, user
 - `ValueSetStatusOptions`: draft, active, retired, unknown
+
+## care/emr/resources/workspace/spec.py
+
+- `WorkspaceStatus`: draft, active, archived
+- `WorkspaceAuthContext`: instance, facility_organization, facility, user
 
 ## care/facility/models/facility.py
 

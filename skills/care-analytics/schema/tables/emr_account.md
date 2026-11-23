@@ -21,7 +21,8 @@ bases: EMRBaseModel (inherited columns: `_base_models.md`)
 - `calculated_at` datetime NULL
 - `total_billable_charge_items` decimal default=0
 - `tags` array<integer> default=list
+- `tags_data` jsonb default=dict
 - `extensions` jsonb default=dict
 - `primary_encounter` foreign_key -> emr_encounter [col: primary_encounter_id] NULL
 
-JSONB shapes (`history`, `meta`, `service_period`, `cached_items`, `total_price_components`, `extensions`): `jsonb/emr_account.md`
+JSONB shapes (`history`, `meta`, `service_period`, `cached_items`, `total_price_components`, `tags_data`, `extensions`): `jsonb/emr_account.md`

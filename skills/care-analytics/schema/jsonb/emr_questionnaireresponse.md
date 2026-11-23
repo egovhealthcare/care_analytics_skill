@@ -14,6 +14,10 @@ Distilled from Pydantic API specs — strong hints, not guarantees; custom seria
 
 - list[?], required — QuestionnaireResponseReadSpec
 
+## cleaned_response
+
+- dict, required — QuestionnaireResponseReadSpec
+
 ## structured_responses
 
 - dict, required — QuestionnaireResponseReadSpec

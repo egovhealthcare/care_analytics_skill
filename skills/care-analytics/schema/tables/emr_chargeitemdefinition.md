@@ -15,8 +15,9 @@ bases: SlugBaseModel (inherited columns: `_base_models.md`)
 - `purpose` string NULL
 - `price_components` jsonb default=list
 - `tags` array<integer> default=list
+- `tags_data` jsonb default=dict
 - `can_edit_charge_item` boolean default=True
 - `category` foreign_key -> emr_resourcecategory [col: category_id] NULL
 - `discount_configuration` jsonb NULL
 
-JSONB shapes (`history`, `meta`, `price_components`, `discount_configuration`): `jsonb/emr_chargeitemdefinition.md`
+JSONB shapes (`history`, `meta`, `price_components`, `tags_data`, `discount_configuration`): `jsonb/emr_chargeitemdefinition.md`
