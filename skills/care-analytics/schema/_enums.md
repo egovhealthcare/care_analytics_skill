@@ -62,6 +62,14 @@ Every enum-ish class and choices constant found in the scanned source, grouped b
 - `DecisionType`: deny, permit
 - `CategoryChoice`: research, patient_privacy, treatment, dnr, comfort_care, acd, adr
 
+## care/emr/resources/detected_issue/constants.py
+
+- `DetectedIssueStatusOptions`: draft, active, inactive, not_done, entered_in_error
+- `DetectedIssueSeverityOptions`: high, moderate, low
+- `DetectedIssueMitigationStatusOptions`: active, entered_in_error
+- `DetectedIssueCategoryOptions`: FOOD, TPROD, DRG, NHP, NONRX, OBSA, AGE, ADALRT, DOSEHINDA, DOSELINDA, GEALRT, PEALRT, COND, HGHT, LACT, PREG, WGHT, CREACT, GEN, GEND, LAB, REACT, ALGY, INT, RREACT, RALG, RAR, RINT, PREVINEF, COMPLY, DUPTHPY, DUPTHPCLS, DUPTHPGEN, ABUSE, FRAUD, PLYDOC, PLYPHRM, DACT, DOSE, DOSECOND, DOSEDUR, DOSEDURH, DOSEDURHIND, DOSEDURL, DOSEDURLIND, DOSEH, DOSEHIND, DOSEHINDSA, DOSEHINDW, DOSEIVL, DOSEIVLIND, DOSEL, DOSELIND, DOSELINDSA, DOSELINDW, MDOSE, TIME, ALRTENDLATE, ALRTSTRTLATE, ENDLATE, STRTLATE, ALLDONE, FULFIL, NOTACTN, NOTEQUIV, NOTEQUIVGEN, NOTEQUIVTHER, TIMING, INTERVAL, MINFREQ, HELD, TOOLATE, TOOSOON, HISTORIC, PATPREF, PATPREFALT, CAREGAP, CODINGGAP
+- `DetectedIssueResourceType`: diagnostic_report, observation, condition, allergy_intolerance, service_request, specimen, questionnaire_response, file_upload, immunization, medication_request
+
 ## care/emr/resources/device/spec.py
 
 - `DeviceStatusChoices`: active, inactive, entered_in_error
@@ -275,8 +283,8 @@ Every enum-ish class and choices constant found in the scanned source, grouped b
 
 ## care/emr/resources/referral/spec.py
 
-- `ReferralStatus`: pending, in_progress, completed, cancelled, rejected
-- `ReferralResourceType`: diagnostic_report, observation, condition, allergy_intolerance, service_request, specimen, questionnaire_response, file_upload, immunization, appointment, referral
+- `ReferralStatus`: draft, pending, in_progress, completed, cancelled, rejected
+- `ReferralResourceType`: diagnostic_report, observation, condition, allergy_intolerance, service_request, specimen, questionnaire_response, file_upload, immunization, medication_request, appointment, referral
 - `ReferralResourceCategory`: source, response, metadata
 
 ## care/emr/resources/report/template/spec.py
@@ -329,7 +337,7 @@ Every enum-ish class and choices constant found in the scanned source, grouped b
 ## care/emr/resources/tag/config_spec.py
 
 - `TagCategoryChoices`: diet, drug, lab, admin, contact, clinical, behavioral, research, advance_directive, safety
-- `TagResource`: encounter, activity_definition, service_request, charge_item, charge_item_definition, patient, token_booking, medication_request_prescription, supply_request_order, supply_delivery_order, account, location
+- `TagResource`: encounter, activity_definition, service_request, charge_item, charge_item_definition, patient, token_booking, medication_request_prescription, supply_request_order, supply_delivery_order, account, location, product_knowledge
 - `TagStatus`: active, archived
 
 ## care/emr/resources/user/spec.py

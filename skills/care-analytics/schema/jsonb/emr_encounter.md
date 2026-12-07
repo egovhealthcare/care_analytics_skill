@@ -32,7 +32,7 @@ Distilled from Pydantic API specs — strong hints, not guarantees; custom seria
 
 ## extensions
 
-- dict, required — EncounterRetrieveSpec
+- dict, optional — EncounterRetrieveSpec
 
 ## definitions
 

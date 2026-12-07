@@ -18,5 +18,7 @@ bases: SlugBaseModel (inherited columns: `_base_models.md`)
 - `definitional` jsonb NULL default=dict
 - `base_unit` jsonb NULL default=dict
 - `category` foreign_key -> emr_resourcecategory [col: category_id] NULL
+- `tags` array<integer> default=list
+- `tags_data` jsonb default=dict
 
-JSONB shapes (`history`, `meta`, `code`, `names`, `storage_guidelines`, `definitional`, `base_unit`): `jsonb/emr_productknowledge.md`
+JSONB shapes (`history`, `meta`, `code`, `names`, `storage_guidelines`, `definitional`, `base_unit`, `tags_data`): `jsonb/emr_productknowledge.md`

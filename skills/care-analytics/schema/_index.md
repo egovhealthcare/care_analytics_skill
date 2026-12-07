@@ -15,6 +15,9 @@ One line per table. Details: `tables/<db_table>.md`. JSONB shapes: `jsonb/<db_ta
 - `emr_condition` (Condition) 12 declared cols, 6 jsonb | FK: emr_encounter, emr_patient
 - `emr_consent` (Consent) 8 declared cols, 4 jsonb | FK: emr_encounter
 - `emr_deliveryorder` (DeliveryOrder) 11 declared cols, 4 jsonb | FK: emr_facilitylocation, emr_invoice, emr_organization, emr_patient
+- `emr_detectedissue` (DetectedIssue) 6 declared cols, 3 jsonb | FK: emr_encounter, emr_patient
+- `emr_detectedissuemitigation` (DetectedIssueMitigation) 5 declared cols, 2 jsonb | FK: emr_detectedissue, users_user
+- `emr_detectedissueresource` (DetectedIssueResource) 4 declared cols, 3 jsonb | FK: emr_detectedissue
 - `emr_device` (Device) 20 declared cols, 4 jsonb | FK: emr_encounter, emr_facilitylocation, emr_facilityorganization, facility_facility
 - `emr_deviceencounterhistory` (DeviceEncounterHistory) 4 declared cols, 2 jsonb | FK: emr_device, emr_encounter
 - `emr_devicelocationhistory` (DeviceLocationHistory) 4 declared cols, 2 jsonb | FK: emr_device, emr_facilitylocation
@@ -59,7 +62,7 @@ One line per table. Details: `tables/<db_table>.md`. JSONB shapes: `jsonb/<db_ta
 - `emr_paymentreconciliation` (PaymentReconciliation) 20 declared cols, 3 jsonb | FK: emr_account, emr_facilitylocation, emr_invoice, facility_facility
 - `emr_procedure` (Procedure) 13 declared cols, 8 jsonb | FK: emr_encounter, emr_patient
 - `emr_product` (Product) 10 declared cols, 4 jsonb | FK: emr_chargeitemdefinition, emr_productknowledge, facility_facility
-- `emr_productknowledge` (ProductKnowledge) 13 declared cols, 7 jsonb | FK: emr_resourcecategory, facility_facility
+- `emr_productknowledge` (ProductKnowledge) 15 declared cols, 8 jsonb | FK: emr_resourcecategory, facility_facility
 - `emr_questionnaire` (Questionnaire) 17 declared cols, 5 jsonb | FK: emr_facilityorganization, emr_questionnaire, facility_facility
 - `emr_questionnairefacilityorganization` (QuestionnaireFacilityOrganization) 2 declared cols, 2 jsonb | FK: emr_facilityorganization, emr_questionnaire
 - `emr_questionnaireorganization` (QuestionnaireOrganization) 2 declared cols, 2 jsonb | FK: emr_organization, emr_questionnaire
@@ -76,7 +79,7 @@ One line per table. Details: `tables/<db_table>.md`. JSONB shapes: `jsonb/<db_ta
 - `emr_resourcerequest` (ResourceRequest) 15 declared cols, 3 jsonb | FK: emr_patient, facility_facility, users_user
 - `emr_resourcerequestcomment` (ResourceRequestComment) 2 declared cols, 2 jsonb | FK: emr_resourcerequest
 - `emr_schedulableresource` (SchedulableResource) 5 declared cols, 2 jsonb | FK: emr_facilitylocation, emr_healthcareservice, facility_facility, users_user
-- `emr_schedule` (Schedule) 11 declared cols, 3 jsonb | FK: emr_chargeitemdefinition, emr_schedulableresource
+- `emr_schedule` (Schedule) 13 declared cols, 4 jsonb | FK: emr_chargeitemdefinition, emr_schedulableresource
 - `emr_servicerequest` (ServiceRequest) 20 declared cols, 5 jsonb | FK: emr_activitydefinition, emr_encounter, emr_healthcareservice, emr_patient, facility_facility, users_user
 - `emr_specimen` (Specimen) 13 declared cols, 6 jsonb | FK: emr_encounter, emr_patient, emr_servicerequest, emr_specimendefinition, facility_facility
 - `emr_specimendefinition` (SpecimenDefinition) 11 declared cols, 6 jsonb | FK: facility_facility

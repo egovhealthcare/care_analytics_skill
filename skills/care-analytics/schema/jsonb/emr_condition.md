@@ -17,7 +17,8 @@ Distilled from Pydantic API specs — strong hints, not guarantees; custom seria
 
 ## body_site
 
-- shape unknown — no spec declares this field (check serializers; default is dict)
+- Coding? (valueset-bound), optional — ChronicConditionUpdateSpec, ConditionSpec, ConditionUpdateSpec, SymptomSpec +1
+- Coding?, optional — ConditionReadSpec
 
 ## onset
 

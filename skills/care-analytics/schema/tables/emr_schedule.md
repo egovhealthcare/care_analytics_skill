@@ -16,5 +16,7 @@ bases: EMRBaseModel (inherited columns: `_base_models.md`)
 - `organizations` array<integer> default=list
 - `care_team` jsonb default=list
 - `encounter_type` string(100) NULL
+- `questionnaire_id` string NULL
+- `extensions` jsonb default=dict
 
-JSONB shapes (`history`, `meta`, `care_team`): `jsonb/emr_schedule.md`
+JSONB shapes (`history`, `meta`, `care_team`, `extensions`): `jsonb/emr_schedule.md`
