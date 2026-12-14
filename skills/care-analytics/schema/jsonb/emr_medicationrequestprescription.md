@@ -8,7 +8,7 @@ Distilled from Pydantic API specs — strong hints, not guarantees; custom seria
 
 ## meta
 
-- dict, optional — BaseMedicationRequestPrescriptionSpec, MedicationRequestPrescriptionReadSpec, MedicationRequestPrescriptionResource, MedicationRequestPrescriptionRetrieveDetailedSpec +4
+- dict, optional — OTPMedicationPrescriptionReadSpec, OTPMedicationPrescriptionRetrieveSpec, BaseMedicationRequestPrescriptionSpec, MedicationRequestPrescriptionReadSpec +6
 
 ## tags_data
 

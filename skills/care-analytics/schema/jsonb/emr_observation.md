@@ -8,7 +8,7 @@ Distilled from Pydantic API specs — strong hints, not guarantees; custom seria
 
 ## meta
 
-- dict, optional — BaseObservationSpec, ObservationReadSpec, ObservationRetrieveSpec, ObservationSpec +1
+- dict, optional — OTPObservationReadSpec, BaseObservationSpec, ObservationReadSpec, ObservationRetrieveSpec +2
 - ClassVar, optional — ObservationCreateSpec
 
 ## category
@@ -17,6 +17,7 @@ Distilled from Pydantic API specs — strong hints, not guarantees; custom seria
 
 ## main_code
 
+- dict?, required — OTPObservationReadSpec
 - Coding?, optional — BaseObservationSpec, ObservationReadSpec, ObservationRetrieveSpec, ObservationSpec +1
 - Coding, required — ObservationCreateSpec
 
@@ -30,6 +31,7 @@ Distilled from Pydantic API specs — strong hints, not guarantees; custom seria
 
 ## value
 
+- dict, required — OTPObservationReadSpec
 - QuestionnaireSubmitResultValue, required — BaseObservationSpec, ObservationCreateSpec, ObservationReadSpec, ObservationRetrieveSpec +1
 - QuestionnaireSubmitResultValue?, optional — ObservationUpdateSpec
 
@@ -43,14 +45,17 @@ Distilled from Pydantic API specs — strong hints, not guarantees; custom seria
 
 ## reference_range
 
+- list[dict], required — OTPObservationReadSpec
 - list[ReferenceRange], optional — BaseObservationSpec, ObservationReadSpec, ObservationRetrieveSpec, ObservationSpec +1
 
 ## interpretation
 
+- dict | str?, required — OTPObservationReadSpec
 - dict, optional — BaseObservationSpec, ObservationReadSpec, ObservationRetrieveSpec, ObservationSpec +1
 
 ## component
 
+- list[dict], required — OTPObservationReadSpec
 - list[Component], optional — BaseObservationSpec, ObservationCreateSpec, ObservationReadSpec, ObservationRetrieveSpec +2
 
 ## definitions

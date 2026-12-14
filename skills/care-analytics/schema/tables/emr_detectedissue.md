@@ -11,5 +11,6 @@ bases: EMRBaseModel (inherited columns: `_base_models.md`)
 - `severity` string(25)
 - `encounter` foreign_key -> emr_encounter [col: encounter_id]
 - `patient` foreign_key -> emr_patient [col: patient_id]
+- `note` string NULL
 
 JSONB shapes (`history`, `meta`, `code`): `jsonb/emr_detectedissue.md`

@@ -15,7 +15,7 @@ One line per table. Details: `tables/<db_table>.md`. JSONB shapes: `jsonb/<db_ta
 - `emr_condition` (Condition) 12 declared cols, 6 jsonb | FK: emr_encounter, emr_patient
 - `emr_consent` (Consent) 8 declared cols, 4 jsonb | FK: emr_encounter
 - `emr_deliveryorder` (DeliveryOrder) 11 declared cols, 4 jsonb | FK: emr_facilitylocation, emr_invoice, emr_organization, emr_patient
-- `emr_detectedissue` (DetectedIssue) 6 declared cols, 3 jsonb | FK: emr_encounter, emr_patient
+- `emr_detectedissue` (DetectedIssue) 7 declared cols, 3 jsonb | FK: emr_encounter, emr_patient
 - `emr_detectedissuemitigation` (DetectedIssueMitigation) 5 declared cols, 2 jsonb | FK: emr_detectedissue, users_user
 - `emr_detectedissueresource` (DetectedIssueResource) 4 declared cols, 3 jsonb | FK: emr_detectedissue
 - `emr_device` (Device) 20 declared cols, 4 jsonb | FK: emr_encounter, emr_facilitylocation, emr_facilityorganization, facility_facility

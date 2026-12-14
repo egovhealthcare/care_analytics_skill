@@ -15,7 +15,7 @@ Generated from the Care source tree. These files are static catalogs for AI-assi
 ## Current Coverage
 
 - Physical tables: 109
-- Pydantic/spec classes read for JSONB inference: 519
+- Pydantic/spec classes read for JSONB inference: 531
 - JSONB columns: 374
 - JSONB columns with Pydantic spec matches: 230
 - JSONB columns with JSON schema validators: 0

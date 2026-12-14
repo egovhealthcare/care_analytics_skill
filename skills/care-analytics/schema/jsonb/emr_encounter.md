@@ -8,7 +8,7 @@ Distilled from Pydantic API specs — strong hints, not guarantees; custom seria
 
 ## meta
 
-- dict, optional — EncounterCreateSpec, EncounterListSpec, EncounterRetrieveSpec, EncounterSpecBase
+- dict, optional — OTPEncounterBaseSpec, EncounterCreateSpec, EncounterListSpec, EncounterRetrieveSpec +1
 
 ## status_history
 
@@ -16,6 +16,7 @@ Distilled from Pydantic API specs — strong hints, not guarantees; custom seria
 
 ## period
 
+- dict, required — OTPEncounterBaseSpec
 - PeriodSpec, optional — EncounterCreateSpec, EncounterListSpec, EncounterRetrieveSpec, EncounterSpecBase
 
 ## hospitalization

@@ -8,7 +8,7 @@ Distilled from Pydantic API specs — strong hints, not guarantees; custom seria
 
 ## meta
 
-- dict, optional — BaseMedicationRequestSpec, MedicationRequestReadSpec, MedicationRequestReadWithoutPrescriptionSpec, MedicationRequestResource +2
+- dict, optional — BaseMedicationRequestSpec, MedicationRequestReadSpec, MedicationRequestReadWithoutPrescriptionSpec, MedicationRequestResource +3
 
 ## method
 
@@ -17,10 +17,12 @@ Distilled from Pydantic API specs — strong hints, not guarantees; custom seria
 ## medication
 
 - Coding? (valueset-bound), optional — BaseMedicationRequestSpec, MedicationRequestReadSpec, MedicationRequestReadWithoutPrescriptionSpec, MedicationRequestSpec
+- dict?, required — OTPPrescribedMedicationSpec
 
 ## dosage_instruction
 
 - list[DosageInstruction], required — BaseMedicationRequestSpec, MedicationRequestReadSpec, MedicationRequestReadWithoutPrescriptionSpec, MedicationRequestSpec
+- list[dict], required — OTPPrescribedMedicationSpec
 
 ## definitions
 
