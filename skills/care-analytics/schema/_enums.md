@@ -9,7 +9,7 @@ Every enum-ish class and choices constant found in the scanned source, grouped b
 
 ## care/emr/resources/action/spec.py
 
-- `ActionContextOptions`: APPOINTMENT, PATIENT
+- `ActionContextOptions`: APPOINTMENT, PATIENT, ENCOUNTER
 
 ## care/emr/resources/activity_definition/spec.py
 
