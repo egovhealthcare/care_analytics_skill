@@ -9,7 +9,7 @@ Distilled from Pydantic API specs — strong hints, not guarantees; custom seria
 ## meta
 
 - dict, optional — PatientOTPBaseSpec, PatientOTPReadSpec, PatientOTPWriteSpec, PatientBaseSpec +5
-- stores (when `__store_metadata__`): {age: int?, identifiers: list[PatientIdentifierConfigRequest], tags: list[TagSetRequest]}
+- stores (when `__store_metadata__`): {age: int | MISSING, identifiers: list[PatientIdentifierConfigRequest], tags: list[TagSetRequest]}
 
 ## instance_identifiers
 
